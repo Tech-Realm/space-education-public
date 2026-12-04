@@ -9,12 +9,12 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [attendance-report](attendance-report/) | 1.0.0 | summarise attendance per student and flag students below an attendance threshold | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
-| [gradebook-weighted](gradebook-weighted/) | 1.0.0 | compute weighted final grades and letter grades for a class from assessment scores | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
-| [lesson-plan-outline](lesson-plan-outline/) | 1.0.0 | generate a timed lesson plan skeleton (objectives, starter, instruction, practice, check, plenary) that fits the period length | - | L2 test-verified · 2/2 via python-stdlib · reliability 4/4 |
-| [quiz-from-question-bank](quiz-from-question-bank/) | 1.0.0 | generate randomised, reproducible quiz versions and answer keys from a question bank | - | L2 test-verified · 2/2 via python-stdlib · reliability 4/4 |
-| [readability-score](readability-score/) | 1.0.0 | score a text's readability (Flesch reading ease and Flesch-Kincaid grade) to match it to a class level | - | L2 test-verified · 2/2 via python-stdlib · reliability 4/4 |
-| [spaced-repetition-schedule](spaced-repetition-schedule/) | 1.0.0 | schedule flashcard reviews with the SM-2 spaced-repetition algorithm | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
+| [attendance-report](attendance-report/) | 1.0.0 | summarise attendance per student and flag students below an attendance threshold | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
+| [gradebook-weighted](gradebook-weighted/) | 1.0.0 | compute weighted final grades and letter grades for a class from assessment scores | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
+| [lesson-plan-outline](lesson-plan-outline/) | 1.0.0 | generate a timed lesson plan skeleton (objectives, starter, instruction, practice, check, plenary) that fits the period length | - | L2 test-verified · 2/2 via python-stdlib · reliability 10/10 |
+| [quiz-from-question-bank](quiz-from-question-bank/) | 1.0.0 | generate randomised, reproducible quiz versions and answer keys from a question bank | - | L2 test-verified · 2/2 via python-stdlib · reliability 10/10 |
+| [readability-score](readability-score/) | 1.0.0 | score a text's readability (Flesch reading ease and Flesch-Kincaid grade) to match it to a class level | - | L2 test-verified · 2/2 via python-stdlib · reliability 10/10 |
+| [spaced-repetition-schedule](spaced-repetition-schedule/) | 1.0.0 | schedule flashcard reviews with the SM-2 spaced-repetition algorithm | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
 
 Keys this space uses (names only; values stay in each user's vault): none
 

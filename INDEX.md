@@ -15,7 +15,7 @@ Goal: Summarise attendance per student and flag students below an attendance thr
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### gradebook-weighted 1.0.0
 
@@ -27,7 +27,7 @@ Goal: Compute weighted final grades and letter grades for a class from assessmen
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### lesson-plan-outline 1.0.0
 
@@ -39,7 +39,7 @@ Goal: Generate a timed lesson plan skeleton (objectives, starter, instruction, p
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 2/2 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 2/2 via python-stdlib · reliability 10/10
 
 ### quiz-from-question-bank 1.0.0
 
@@ -51,7 +51,7 @@ Goal: Generate randomised, reproducible quiz versions and answer keys from a que
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 2/2 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 2/2 via python-stdlib · reliability 10/10
 
 ### readability-score 1.0.0
 
@@ -63,7 +63,7 @@ Goal: Score a text's readability (Flesch reading ease and Flesch-Kincaid grade) 
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 2/2 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 2/2 via python-stdlib · reliability 10/10
 
 ### spaced-repetition-schedule 1.0.0
 
@@ -75,5 +75,5 @@ Goal: Schedule flashcard reviews with the SM-2 spaced-repetition algorithm.
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 <!-- lp:generated:end -->
