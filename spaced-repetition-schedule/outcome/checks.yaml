@@ -1,0 +1,4 @@
+checks:
+  - name: sm2-fixture
+    run: "python3 code/sm2.py --grades 5,5,5,2,4"
+    expect_regex: "grade 5 interval 1 ef 2\\.60[\\s\\S]*grade 5 interval 6 ef 2\\.70[\\s\\S]*grade 5 interval 16 ef 2\\.80[\\s\\S]*grade 2 interval 1 ef 2\\.48[\\s\\S]*grade 4 interval 1 ef 2\\.48"

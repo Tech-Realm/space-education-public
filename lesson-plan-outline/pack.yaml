@@ -1,0 +1,31 @@
+name: lesson-plan-outline
+version: 1.0.0
+category: education
+summary: "generate a timed lesson plan skeleton (objectives, starter, instruction, practice, check, plenary) that fits the period length"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: lesson-plan
+outcome: "generate a timed lesson plan skeleton (objectives, starter, instruction, practice, check, plenary) that fits the period length"
+inputs: "topic, period minutes, objectives"
+tools: [python3]
+compute: own
+domain_knowledge: "gradual release (I do, we do, you do) and exit-ticket checks; Bloom's verbs for objectives"
+verification: L2
+evidence: "outcome/results.json (run r_2c3fcba185, route python-stdlib, 2026-12-04; 2 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.1s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/lesson.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

@@ -1,0 +1,7 @@
+checks:
+  - name: easy
+    run: "python3 code/readability.py outcome/fixtures/easy.txt"
+    expect_regex: "flesch (9\\d|1\\d\\d)\\.\\d grade -?[0-2]\\.\\d"
+  - name: hard
+    run: "python3 code/readability.py outcome/fixtures/hard.txt"
+    expect_regex: "flesch -?\\d+\\.\\d grade (1[6-9]|[2-9]\\d)\\.\\d"

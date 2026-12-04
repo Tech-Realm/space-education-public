@@ -1,0 +1,60 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.1
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:17:23",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_f341ef6b1d",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T00:17:23",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_b7f60d74d9",
+        "secs": 0.05
+      },
+      {
+        "at": "2026-12-04T00:17:23",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_7b8c73ec33",
+        "secs": 0.05
+      },
+      {
+        "at": "2026-12-04T10:11:42",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_d2ff550020",
+        "secs": 0.23
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 4,
+      "total": 4
+    },
+    "route": "python-stdlib",
+    "run": "r_d2ff550020",
+    "secs": 0.23,
+    "total": 1
+  }
+}

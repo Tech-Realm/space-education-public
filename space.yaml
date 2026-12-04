@@ -1,0 +1,9 @@
+id: education-public
+title: "Education (public packs)"
+category: education
+category_title: "Education"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the education space: 6 complete public packs."
+license: MIT
+env: []

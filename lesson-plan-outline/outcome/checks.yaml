@@ -1,0 +1,7 @@
+checks:
+  - name: lesson-40
+    run: "python3 code/lesson.py --topic Fractions --minutes 40 --objective 'Add fractions with like denominators'"
+    expect_regex: "Students will be able to add fractions[\\s\\S]*exit ticket[\\s\\S]*total 40"
+  - name: lesson-55
+    run: "python3 code/lesson.py --topic Photosynthesis --minutes 55 --objective 'Explain inputs and outputs'"
+    expect_regex: "total 55"
